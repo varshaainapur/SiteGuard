@@ -1,0 +1,6 @@
+{
+  "name": "SiteGuard AI",
+  "description": "Smart construction vehicle safety assistant using real-time client-side AI object detection and voice warnings for low-visibility worksites.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
